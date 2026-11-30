@@ -1,0 +1,14 @@
+# Your own material stays out of git by default. Delete a line only if you know where the repo is going.
+raw/**
+!raw/**/
+!raw/**/.gitkeep
+00-inbox/claude-export/**
+!00-inbox/claude-export/**/
+!00-inbox/claude-export/**/.gitkeep
+
+# Obsidian and system clutter
+.obsidian/workspace*.json
+.obsidian/plugins/
+.trash/
+.DS_Store
+__pycache__/
