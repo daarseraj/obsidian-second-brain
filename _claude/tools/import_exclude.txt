@@ -1,0 +1,5 @@
+# One regular expression per line, matched against conversation titles (case-insensitive).
+# Matching chats are not imported into raw/chats. Use it for anything that must stay out of the vault,
+# for example employer-confidential work chats.
+# Example (remove the # to turn it on):
+# ^acme internal
