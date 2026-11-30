@@ -1,0 +1,5 @@
+{
+  "folder": "50-daily",
+  "format": "YYYY-MM-DD",
+  "template": "_templates/Daily"
+}
